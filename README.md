@@ -8,6 +8,13 @@ On the official build the bars could stay on screen and cover the top and bottom
 ([issue 3893](https://github.com/Vita3K/Vita3K/issues/3893)).
 Tested on one device only: AYN Thor, Android 13.
 
+| Before (official 3995) | After (this build) |
+| --- | --- |
+| ![Black strips cover the top and bottom of the game](images/before.png) | ![The game fills the whole screen](images/after.png) |
+
+*Tales from Space: Mutant Blobs Attack on the AYN Thor. Game artwork belongs to its owners and is not
+covered by this repository's license.*
+
 ## What changed (26 December 2026)
 
 - Added `patch/BarsHider.smali`: on Android 11 and later, asks Android to hide the system bars every
