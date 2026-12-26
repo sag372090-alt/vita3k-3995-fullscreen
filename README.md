@@ -124,7 +124,7 @@ report problems with this build to them. License: GPL-2.0, same as Vita3K
 </div>
 
 <details>
-<summary><b>عندي Vita3K من قبل: كيف أحافظ على ألعابي وحفظي</b></summary>
+<summary dir="rtl"><b>المحاكي موجود عندي من قبل: كيف أحافظ على ألعابي وحفظي</b></summary>
 
 <div dir="rtl">
 
@@ -171,7 +171,7 @@ adb shell chmod -R 777 /sdcard/Android/data/org.vita3k.emulator/files
 </details>
 
 <details>
-<summary><b>الجهاز اللي تجربت عليه</b></summary>
+<summary dir="rtl"><b>الجهاز اللي تجربت عليه</b></summary>
 
 <div dir="rtl">
 
@@ -191,7 +191,7 @@ adb shell chmod -R 777 /sdcard/Android/data/org.vita3k.emulator/files
 </details>
 
 <details>
-<summary><b>وش تغيّر، وكيف تبنيها بنفسك</b></summary>
+<summary dir="rtl"><b>وش تغيّر، وكيف تبنيها بنفسك</b></summary>
 
 <div dir="rtl">
 
