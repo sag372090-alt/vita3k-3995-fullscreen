@@ -197,7 +197,7 @@ adb shell chmod -R 777 /sdcard/Android/data/org.vita3k.emulator/files
 
 ## كيف تبنيها بنفسك
 
-**الخطوة 1:** جهّز ملف أندرويد الرسمي من نسخة `3995-6e52f1ce`، وبصمته SHA-256:
+**الخطوة 1:** جهّز ملف أندرويد الرسمي من نسخة 3995 (رقم الكود `6e52f1ce`)، وبصمته SHA-256:
 
 </div>
 
@@ -217,7 +217,7 @@ java -jar apktool_3.0.3.jar d -o src official.apk
 
 <div dir="rtl">
 
-**الخطوة 3:** انسخ `patch/BarsHider.smali` إلى المجلد `src/smali/org/vita3k/emulator/`، وطبّق
+**الخطوة 3:** انسخ `patch/BarsHider.smali` إلى المجلد `src/smali/org/vita3k/emulator`، وطبّق
 `patch/Emulator.smali.patch` على ملف `Emulator.smali` في نفس المجلد.
 
 **الخطوة 4:** ابنِ التطبيق، ثم جهّزه بـ`zipalign -p 4` ووقّعه بـ`apksigner sign` بمفتاحك الخاص:
