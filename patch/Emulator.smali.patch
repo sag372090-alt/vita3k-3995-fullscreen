@@ -1,0 +1,11 @@
+--- a/Emulator.smali
++++ b/Emulator.smali
+@@ -1115,6 +1115,8 @@
+     .line 15
+     .line 16
+     .line 17
++    invoke-static {p0}, Lorg/vita3k/emulator/BarsHider;->start(Landroid/app/Activity;)V
++
+     return-void
+ .end method
+ 
